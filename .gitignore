@@ -1,0 +1,10 @@
+# macOS files
+.DS_Store
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
